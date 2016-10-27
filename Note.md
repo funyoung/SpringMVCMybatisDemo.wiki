@@ -1,0 +1,1 @@
+Intellj Idea set up the Catalina within ~/.IntelliJIdea2016.2/system/tomcat/
