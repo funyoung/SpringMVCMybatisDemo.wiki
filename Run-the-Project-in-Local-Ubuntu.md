@@ -9,7 +9,16 @@ Import project within IntelLJ Idea
 
 1. download IntelLJ Idea and install it
 1. startup Idea IDE and then File > Import Project... then specify file path ~/develop/github/server_test/SpringMVCMybatisDemo
-1. within import option dialog, choose "Import project from external model" > Eclipse
+1. within import option dialog, choose "Import project from external model" > Maven
 
+Config IntelLJ Idea with tomcat
+
+1. install tomcat from http://tomcat.apache.org/download-80.cgi
+1. [IntelliJ IDEA 15 配置 Tomcat8](http://blog.csdn.net/jiankunking/article/details/51921092)
+
+Init database
+
+1. download and install mysql
+1. init database table
 
  
