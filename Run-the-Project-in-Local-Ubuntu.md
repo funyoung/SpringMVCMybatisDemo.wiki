@@ -28,23 +28,38 @@ Init database [Ubuntu MYSQL环境搭建](http://www.tuicool.com/articles/2EfM7f)
 1. database table port:3306 table name: wldemo
 
 `$ mysql -u root -p`
+
 `mysql> grant all privileges on *.* to root@"%" identified by "123456"`
+
 `mysql> use wldemo;`
 
 1. import or create table 'user' and 'tb_token'
 
 +-------+------------------+------+-----+---------+----------------+
+
 | Field | Type             | Null | Key | Default | Extra          |
-+-------+------------------+------+-----+---------+----------------+
-| _id   | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
-| name  | varchar(45)      | YES  |     | NULL    |                |
-| age   | int(11)          | YES  |     | NULL    |                |
+
 +-------+------------------+------+-----+---------+----------------+
 
+| _id   | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+
+| name  | varchar(45)      | YES  |     | NULL    |                |
+
+| age   | int(11)          | YES  |     | NULL    |                |
+
++-------+------------------+------+-----+---------+----------------+
+
+
 +------------+--------------+------+-----+---------+-------+
+
 | Field      | Type         | Null | Key | Default | Extra |
+
 +------------+--------------+------+-----+---------+-------+
+
 | _key       | varchar(15)  | NO   | PRI | NULL    |       |
+
 | _token     | varchar(100) | NO   |     | NULL    |       |
+
 | _expire_at | int(11)      | YES  |     | NULL    |       |
+
 +------------+--------------+------+-----+---------+-------+
