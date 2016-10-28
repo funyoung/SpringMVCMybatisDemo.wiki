@@ -21,9 +21,14 @@ Shooting
 1. modify log4j.properties to remove hard code of personal path.
 1. update pom.xml to make mapping folder was copy to target/
 
-Init database
+Init database [Ubuntu MYSQL环境搭建](http://www.tuicool.com/articles/2EfM7f)
 
-1. download and install mysql
-1. init database table
+1. download and install mysql: sudo apt-get install mysql-server
+1. user: root password: 123456
+1. database table port:3306 table name: wldemo
+
+`$ mysql -u root -p`
+`mysql> grant all privileges on *.* to root@"%" identified by "123456"`
+
 
  
