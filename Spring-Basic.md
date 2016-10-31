@@ -19,3 +19,13 @@ Spring的４种自动装配autowire技术减少对property和constructor-arg元�
 应用中的多处功能（安全，事务，其它...）与业务逻辑相分离
 
 [《Spring实战》学习笔记-第五章：构建Spring web应用](http://www.jianshu.com/p/74357110e4cc)
+
+Spring MVC处理web请求的处理过程、如何写简单的控制器和控制器方法来处理Http请求、如何使用mockito框架测试控制器方法。
+
+[《Spring实战》学习笔记-第六章：web视图解析](http://www.jianshu.com/p/7682fac3e4d4)
+
+Spring MVC处理请求，来自控制器的结果的model数据需要解析到views中并在用户的浏览器中进行展示。Spring在视图解析方面可以提供传统的JSP和较为高级的Apache Tile页面引擎。
+
+[《Spring实战》学习笔记-第七章：Spring MVC进阶](http://www.jianshu.com/p/48c59e823509)
+
+[《Spring实战》学习笔记-第八章：使用Spring Web Flow](http://www.jianshu.com/p/6c44902a8e4e)
